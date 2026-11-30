@@ -3,3 +3,4 @@ output/
 .playwright-cli/
 *.log
 .DS_Store
+skills/clone-site/scripts/probes.bundle.js
